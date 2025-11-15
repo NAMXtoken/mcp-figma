@@ -1,0 +1,232 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;600;700&display=swap');
+
+#root {
+  width: 100%;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2.5rem 1rem;
+  background: radial-gradient(circle at 20% 20%, rgba(139, 59, 145, 0.35), transparent 60%),
+    radial-gradient(circle at 80% 0%, rgba(255, 196, 125, 0.25), transparent 45%), #120d0e;
+  font-family: 'Roboto', 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.onboard-card {
+  position: relative;
+  width: min(420px, 100%);
+  border-radius: 20px;
+  padding: 32px 28px 28px;
+  background: linear-gradient(160deg, #201a1b 0%, #351b35 65%, #53234c 100%);
+  color: #f6eef0;
+  box-shadow: 0 25px 60px rgba(16, 6, 11, 0.65);
+  overflow: hidden;
+}
+
+.card-sheen {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: linear-gradient(120deg, rgba(255, 255, 255, 0.1), transparent 45%);
+  mix-blend-mode: screen;
+  pointer-events: none;
+}
+
+.hero {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.eyebrow {
+  font-size: 0.8rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 8px;
+}
+
+.hero h1 {
+  font-size: 1.6rem;
+  margin: 0 0 0.75rem;
+}
+
+.subtitle {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.interest-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 32px;
+}
+
+.interest-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 18px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.interest-avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  font-size: 1.5rem;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.interest-copy {
+  flex: 1;
+}
+
+.interest-title {
+  margin: 0;
+  font-weight: 600;
+}
+
+.interest-description {
+  margin: 2px 0 0;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+}
+
+.pill-button {
+  border: none;
+  border-radius: 999px;
+  padding: 8px 18px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #fef9fb;
+  background: rgba(255, 255, 255, 0.14);
+  cursor: pointer;
+  transition: transform 120ms ease, background 120ms ease;
+}
+
+.pill-button:hover {
+  transform: translateY(-1px);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.pill-button.secondary {
+  background: transparent;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.pill-button.primary {
+  background: linear-gradient(120deg, #ea4c89, #f0634c);
+  box-shadow: 0 10px 25px rgba(240, 99, 76, 0.45);
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.section-heading h2 {
+  margin: 4px 0 0;
+  font-size: 1.1rem;
+}
+
+.link-button {
+  border: none;
+  background: transparent;
+  color: #fdb0ff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.suggestion-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 28px;
+}
+
+.suggestion-card {
+  display: flex;
+  gap: 16px;
+  border-radius: 18px;
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.suggestion-media {
+  width: 68px;
+  display: grid;
+  gap: 6px;
+}
+
+.suggestion-media span {
+  display: block;
+  height: 32px;
+  border-radius: 999px;
+  background: linear-gradient(120deg, rgba(255, 255, 255, 0.45), rgba(255, 255, 255, 0.1));
+}
+
+.suggestion-copy {
+  flex: 1;
+}
+
+.suggestion-title {
+  margin: 0;
+  font-weight: 600;
+}
+
+.suggestion-summary {
+  margin: 4px 0 10px;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.suggestion-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.suggestion-tags span {
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.cta-row {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+}
+
+@media (max-width: 480px) {
+  .onboard-card {
+    padding: 28px 20px;
+  }
+
+  .interest-item {
+    align-items: flex-start;
+  }
+
+  .suggestion-card {
+    flex-direction: column;
+  }
+
+  .cta-row {
+    flex-direction: column;
+  }
+}
